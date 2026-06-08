@@ -23,3 +23,4 @@ This project explores text prediction and autocorrection datasets to analyze use
 ## Author
 
 Rohan Khachane
+# Autocomplete-and-Autocorrect-Data-Analytics
